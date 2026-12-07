@@ -1,19 +1,21 @@
 <h1 align="center">Hi 👋, I'm Zach Leibman</h1>
-<h3 align="center">A full stack developer based in the New York City area</h3>
+<h3 align="center">A Full-Stack Developer and IT Professional based in the New York City area</h3>
 
-- 🔭 I’m currently working on **My startup BoomerangBoard and getting Certifications**
+- 🔭 I'm currently working as **Technical Lead at BoomerangBoard and pursuing professional certifications**
 
-- 🌱 I’m currently learning **IT, Cybersecurity, and a few game engines (Unity/Unreal)**
+- 🌱 I'm currently expanding my expertise in **Cloud Infrastructure, Cybersecurity, and Systems Administration**
 
-- 💬 Ask me about **Java, Python, and OO Programming**
+- 💬 Ask me about **Full-Stack Development, Database Management, and Technical Troubleshooting**
 
-- 👨‍💻 All of my projects are available **here on my github**
+- 🔧 I'm passionate about **Hardware Restoration, Homelabbing, and Technology Preservation**
 
-- 📫 How to reach me: **Zachleibman@yahoo.com** or on [linkedin](www.linkedin.com/in/zach-leibman)
+- 👨‍💻 Explore my projects **here on GitHub**
 
-- 📄 Know about my experiences [here](https://drive.google.com/file/d/11AcUVtj1d-BpBhJEl9Y9pBI2jnpI8o2j/view?usp=drive_link)
+- 📫 Connect with me via [Email](mailto:Zachleibman@yahoo.com) or [LinkedIn](https://www.linkedin.com/in/zach-leibman)
 
-- ⚡ Fun fact: **I also study acting and art**
+- 📄 View my professional experience [here](https://drive.google.com/file/d/14NyPtsU52Prl1jMdU66u9FQ99_dIbKvx/view?usp=drive_link)
+
+- ⚡ Fun fact: **I also have a background in Theatre Performance and a passion for acting, art, and game development**
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
